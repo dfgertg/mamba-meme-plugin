@@ -1,0 +1,9 @@
+{
+  "name": "mamba-meme-generator",
+  "version": "1.1.0",
+  "description": "Mamba Meme (牢图/曼巴化) generator for image-capable agents: turns any character image into a Mamba-style meme using 28 distilled transformation rules and bundled reference assets. Includes /mamba on|off|auto switch.",
+  "author": {
+    "name": "Mamba Meme Studio"
+  },
+  "keywords": ["meme", "image-generation", "mamba", "牢图", "skills"]
+}

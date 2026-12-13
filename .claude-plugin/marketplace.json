@@ -1,0 +1,13 @@
+{
+  "name": "mamba-meme",
+  "owner": {
+    "name": "Mamba Meme Studio"
+  },
+  "plugins": [
+    {
+      "name": "mamba-meme-generator",
+      "source": "./",
+      "description": "牢图（曼巴化/牢大化）生图插件，支持 /mamba on|off|auto 一键开关。"
+    }
+  ]
+}
