@@ -1,0 +1,10 @@
+description = "牢图插件一键开关：/mamba on | off | auto | toggle | status | mode <档位>"
+prompt = """
+执行牢图插件开关，参数：{{args}}（为空时视为 status）。
+
+1. 运行下面的命令（没有 python 时改用 python3）：
+   python ~/.gemini/extensions/mamba-meme-generator/skills/mamba-meme-generator/scripts/mamba_toggle.py {{args}}
+   Windows 下 ~ 为 %USERPROFILE%。若扩展装在其他目录，请先定位 mamba_toggle.py 再执行。
+2. 若无法运行 Python，直接把 {"status": "<on|off|auto>", "default_mode": "standard-blend"} 写入 ~/.mamba-meme/state.json。
+3. 把脚本输出的状态行原样回复给用户，不要生成图片。
+"""
