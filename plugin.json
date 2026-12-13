@@ -1,0 +1,17 @@
+{
+  "name": "mamba-meme-generator",
+  "displayName": "星穹铁道牢图生成插件",
+  "version": "1.1.0",
+  "description": "通用牢图（曼巴化/牢大化）生图插件：基于 28 组原图-牢图视觉规律与曼巴通用素材，把任意角色图做成新牢图。支持 /mamba on|off|auto 一键开关。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "把这张角色图片做成牢图，保留原有刘海和二次元彩瞳",
+    "重度牢化这张立绘：换上湖人24号黄球衣、康师傅冰红茶和篮球",
+    "/mamba status"
+  ],
+  "author": {
+    "name": "Mamba Meme Studio"
+  },
+  "homepage": "https://github.com/dfgertg/mamba-meme-plugin",
+  "repository": "https://github.com/dfgertg/mamba-meme-plugin"
+}

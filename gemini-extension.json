@@ -1,0 +1,6 @@
+{
+  "name": "mamba-meme-generator",
+  "version": "1.1.0",
+  "description": "牢图（曼巴化/牢大化）生图插件：根据 28 组原图-牢图规律与内置曼巴素材把任意角色图做成新牢图，支持 /mamba on|off|auto 一键开关。",
+  "contextFileName": "GEMINI.md"
+}

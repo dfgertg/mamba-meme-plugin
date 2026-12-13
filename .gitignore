@@ -1,0 +1,18 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Secrets & local configs
+.env
+*.local
+
+# Generated outputs
+output_*.png
+output_*.jpg
+mamba_output.*
